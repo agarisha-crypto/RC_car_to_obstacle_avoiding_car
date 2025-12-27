@@ -1,0 +1,4 @@
+## Known Limitations
+- Currently supports only single motor control
+- Turning logic not implemented yet
+- Power distribution needs further optimization
